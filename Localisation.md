@@ -1,3 +1,27 @@
+# Game language
+
+The Roblox client guesses its language from account settings and region, which often does not match what you want. This option pins the in-game language to the one shown on the website.
+
+## Forcing the game language
+
+Settings → Behaviour → Force game language.
+
+It works by editing the launch arguments: launching from the website puts `gameLocale:<language>` on the command line, and Luckstrap copies that value into `robloxLocale`, so the client starts in that language.
+
+That means it only applies when you press "Play" on the Roblox website. Launching from Luckstrap's favourites or recently played has no `gameLocale` on the command line, so the option does nothing there.
+
+## Launcher language
+
+Settings → Appearance → Language.
+
+Follows the system by default. Language files live in `Bloxstrap/Resources/Strings.*.resx`, missing translations can be sent as a pull request.
+
+## Still the wrong language in game
+
+First confirm the game was launched from the website. If the website itself shows the wrong language, change the language setting at the bottom of the Roblox site and launch again.
+
+---
+
 # 游戏语言
 
 Roblox 客户端默认按账号设置和地区猜语言，经常和你想的不一样。这个选项可以把游戏内语言固定成网页上显示的语言。

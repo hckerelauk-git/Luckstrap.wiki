@@ -1,3 +1,40 @@
+# Discord status not showing
+
+Check these in order.
+
+## 1. Discord desktop client is running
+
+The web version and the mobile app cannot receive local status. It has to be the desktop client installed on the same PC, logged into the same account.
+
+## 2. Both switches are on
+
+Settings → Integrations:
+
+- Enable activity tracking
+- Show game activity
+
+The second switch is greyed out while the first is off.
+
+## 3. The game was launched by Luckstrap
+
+Starting a game from the browser, or from the Roblox desktop app, will not produce a status. The client has to be started by Luckstrap.
+
+## 4. Activity sharing is allowed in Discord
+
+Discord user settings → Activity privacy → turn on "Share your detected activities with others".
+
+Invisible mode hides your status from others; seeing it yourself is normal.
+
+## 5. Restart once
+
+After a Discord update or reinstall, the existing connection drops. Close the game, quit Discord, open it again, then launch from Luckstrap.
+
+## Still not working
+
+Open the latest log in `%LOCALAPPDATA%\Luckstrap\Logs` and search for `RichPresence` and `Activity`. If there is no connection entry at all, step 2 most likely did not take effect.
+
+---
+
 # Discord 状态不显示
 
 按顺序检查。

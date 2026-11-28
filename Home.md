@@ -1,5 +1,50 @@
 # Luckstrap
 
+A Roblox launcher based on [Bloxstrap](https://github.com/bloxstraplabs/bloxstrap).
+
+Multiple accounts, favourites, region picking, FastFlags, mods, Discord status.
+
+## Download
+
+Grab a build from [Releases](https://github.com/hckerelauk-git/Luckstrap/releases).
+
+| File | Needs .NET 10 desktop runtime | Notes |
+|---|---|---|
+| `Luckstrap-full.exe` | No | Single file, about 186 MB |
+| `Luckstrap-lite.exe` | Yes | Single file, about 13 MB |
+| `Luckstrap-v*-win-x64-full-compressed.zip` | No | Unpacks itself on launch, about a second slower |
+| `Luckstrap-v*-win-x64-lite-compressed.zip` | Yes | Unpacks to an exe plus a pile of dlls, do not take the exe alone |
+
+If the runtime is missing, Windows shows a prompt with a download link.
+
+## Install
+
+Double-click the exe. The first launch asks where to install, after that use the Start menu or desktop shortcut.
+
+Configuration lives in `%LOCALAPPDATA%\Luckstrap`, separate from Bloxstrap.
+
+## Migrating from Bloxstrap
+
+Install over it. Settings, favourites and accounts do not carry over, they have to be set up again.
+
+## Documentation
+
+- [FastFlags presets](FastFlags)
+- [Activity tracking and Discord status](Activity-Tracking)
+- [Discord status not showing](Discord-Rich-Presence)
+- [Mods](Mods)
+- [Shortcut icons](Shortcut-Icons)
+- [Game language](Localisation)
+- [Roblox download failures](Unable-to-download-Roblox)
+
+## Feedback
+
+Report problems in [Issues](https://github.com/hckerelauk-git/Luckstrap/issues) and attach the log from `%LOCALAPPDATA%\Luckstrap\Logs`.
+
+---
+
+# Luckstrap（中文）
+
 Roblox 启动器，基于 [Bloxstrap](https://github.com/bloxstraplabs/bloxstrap) 修改。
 
 多账号、收藏、区服选择、FastFlags、模组、Discord 状态。

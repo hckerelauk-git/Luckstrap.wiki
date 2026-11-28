@@ -1,3 +1,42 @@
+# Roblox crashes or does not launch
+
+## Rule out mods and FastFlags first
+
+Settings → Mods, turn every preset off. Settings → FastFlags, turn on "reset configuration" once.
+
+Those two are where client files get modified, so they are the most likely cause. Re-enable them one at a time afterwards.
+
+## Check the log
+
+The newest file in `%LOCALAPPDATA%\Luckstrap\Logs`, search for `ERROR`.
+
+Where it stops tells you which half of the problem it is:
+
+- Stops during launch → the client files are incomplete, do a forced reinstall
+- Crashes after entering a game → most likely FastFlags, especially the frame rate cap and lighting
+
+## Force a reinstall
+
+Settings → Behaviour → Force reinstall Roblox, turn it on, launch once.
+
+Turn the switch back off afterwards.
+
+## Compatibility settings
+
+Settings → Mods → Compatibility settings opens the Windows fullscreen optimisation setting.
+
+If the client starts to a black screen or flashes and exits, you can also right-click `Luckstrap.exe` → Properties → Compatibility and disable fullscreen optimisations.
+
+## Antivirus
+
+Some antivirus products treat the mod files Luckstrap writes into the version folder as tampering. Add the install folder and `%LOCALAPPDATA%\Luckstrap` to the whitelist.
+
+## Still crashing
+
+Open an [issue](https://github.com/hckerelauk-git/Luckstrap/issues) with the log. If the log contains `Unhandled exception`, paste that section too.
+
+---
+
 # Roblox 崩溃或无法启动
 
 ## 先排除模组和 FastFlags
