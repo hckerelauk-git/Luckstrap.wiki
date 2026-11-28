@@ -44,7 +44,6 @@ On launch, Luckstrap rewrites the client font family configuration to point at t
 - Only touch client files, do not modify anything in `Versions`, it gets overwritten on update
 - A failed mod application does not block the game from starting, the log records it
 
----
 
 # 模组
 

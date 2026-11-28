@@ -40,7 +40,6 @@ Requirements:
 
 If it does not show, see [Discord status not showing](Discord-Rich-Presence).
 
----
 
 # 游戏跟踪与 Discord 状态
 

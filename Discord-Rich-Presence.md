@@ -33,7 +33,6 @@ After a Discord update or reinstall, the existing connection drops. Close the ga
 
 Open the latest log in `%LOCALAPPDATA%\Luckstrap\Logs` and search for `RichPresence` and `Activity`. If there is no connection entry at all, step 2 most likely did not take effect.
 
----
 
 # Discord 状态不显示
 

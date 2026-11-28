@@ -47,7 +47,6 @@ Turn the switch back off afterwards, otherwise it reinstalls on every launch.
 
 Open an [issue](https://github.com/hckerelauk-git/Luckstrap/issues) with the log file and a screenshot of the network test result.
 
----
 
 # 下载 Roblox 失败
 

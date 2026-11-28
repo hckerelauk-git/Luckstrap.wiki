@@ -41,7 +41,6 @@ Install over it. Settings, favourites and accounts do not carry over, they have 
 
 Report problems in [Issues](https://github.com/hckerelauk-git/Luckstrap/issues) and attach the log from `%LOCALAPPDATA%\Luckstrap\Logs`.
 
----
 
 # Luckstrap（中文）
 

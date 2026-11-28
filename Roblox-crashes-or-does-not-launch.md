@@ -35,7 +35,6 @@ Some antivirus products treat the mod files Luckstrap writes into the version fo
 
 Open an [issue](https://github.com/hckerelauk-git/Luckstrap/issues) with the log. If the log contains `Unhandled exception`, paste that section too.
 
----
 
 # Roblox 崩溃或无法启动
 

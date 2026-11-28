@@ -20,7 +20,6 @@ Follows the system by default. Language files live in `Bloxstrap/Resources/Strin
 
 First confirm the game was launched from the website. If the website itself shows the wrong language, change the language setting at the bottom of the Roblox site and launch again.
 
----
 
 # 游戏语言
 

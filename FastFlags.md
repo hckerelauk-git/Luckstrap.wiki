@@ -48,7 +48,6 @@ When Windows display scaling is above 100%, Roblox lowers its render resolution 
 
 This option is not exposed in the interface. The flag names stay in the code for reference.
 
----
 
 # FastFlags 预设
 
