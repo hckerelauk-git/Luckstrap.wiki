@@ -44,23 +44,6 @@ Roblox 有三种光照技术，越新的越吃性能。游戏作者一般按目�
 
 Windows 显示缩放大于 100% 时，Roblox 会按比例降低渲染分辨率来省性能。开启后按原始分辨率渲染，画面更清晰，帧率会低一些。笔记本用电池的时候不建议开。
 
-## GUI hiding
-
-对应 `DFIntCanHideGuiGroupId`，值是 `32380007`。
-
-这个 flag 按群组生效，账号在对应的 Roblox 群组里才有用。启用后游戏内可以用组合键切换界面元素：
-
-| 组合键 | 作用 |
-|---|---|
-| Ctrl + Shift + B | 3D 空间里的界面（BillboardGui、SurfaceGui） |
-| Ctrl + Shift + C | 游戏自己画的 ScreenGui |
-| Ctrl + Shift + G | Roblox 自带的界面 |
-| Ctrl + Shift + N | 玩家头顶的名字 |
-
-四个一起按，截出来的画面是干净的。
-
-启用后菜单里会多一个 freecam 选项，那个用不了，忽略就行。
-
 ## Escape menu version
 
 这个选项没有在界面上开放，flag 名留在代码里备查。
