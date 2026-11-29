@@ -10,10 +10,12 @@ Download a build from [Releases](https://github.com/hckerelauk-git/Luckstrap/rel
 
 | File | Needs .NET 10 desktop runtime | Notes |
 |---|---|---|
-| `Luckstrap-full.exe` | No | Single file, about 186 MB |
+| `Luckstrap-full.exe` | No | Single file, about 177 MB |
 | `Luckstrap-lite.exe` | Yes | Single file, about 13 MB |
 | `Luckstrap-v*-win-x64-full-compressed.zip` | No | Self-extracting, adds about a second to startup |
 | `Luckstrap-v*-win-x64-lite-compressed.zip` | Yes | Exe plus dlls, keep them in one folder |
+
+`Luckstrap.exe` without a suffix is for auto-update from older versions.
 
 The runtime is a separate download from [Microsoft](https://dotnet.microsoft.com/download/dotnet/10.0).
 
@@ -55,10 +57,12 @@ Roblox 启动器，基于 [Bloxstrap](https://github.com/bloxstraplabs/bloxstrap
 
 | 文件 | 需要 .NET 10 桌面运行时 | 说明 |
 |---|---|---|
-| `Luckstrap-full.exe` | 不需要 | 单文件，约 186 MB |
+| `Luckstrap-full.exe` | 不需要 | 单文件，约 177 MB |
 | `Luckstrap-lite.exe` | 需要 | 单文件，约 13 MB |
 | `Luckstrap-v*-win-x64-full-compressed.zip` | 不需要 | 自解压，启动多约一秒 |
 | `Luckstrap-v*-win-x64-lite-compressed.zip` | 需要 | exe 和 dll 放在同一目录 |
+
+不带后缀的 `Luckstrap.exe` 供旧版本自动更新使用。
 
 运行时从 [微软](https://dotnet.microsoft.com/download/dotnet/10.0) 下载。
 
