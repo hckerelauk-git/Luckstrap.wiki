@@ -88,4 +88,4 @@ Roblox 启动器，基于 [Bloxstrap](https://github.com/bloxstraplabs/bloxstrap
 
 ## 反馈
 
-问题提到 [Issues](https://github.com/hckerelauk-git/Luckstrap/issues)，附上 `%LOCALAPPDATA%\Luckstrap\Logs` 里的日志。
+问题提交到 [Issues](https://github.com/hckerelauk-git/Luckstrap/issues)，附上 `%LOCALAPPDATA%\Luckstrap\Logs` 里的日志。
