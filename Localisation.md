@@ -1,14 +1,14 @@
 # Game language
 
-The Roblox client guesses its language from account settings and region, which often does not match what you want. This option pins the in-game language to the one shown on the website.
+The Roblox client picks its language from account settings and region. This option pins the in-game language to the one shown on the website.
 
 ## Forcing the game language
 
 Settings → Behaviour → Force game language.
 
-It works by editing the launch arguments: launching from the website puts `gameLocale:<language>` on the command line, and Luckstrap copies that value into `robloxLocale`, so the client starts in that language.
+The option edits the launch arguments: launching from the website puts `gameLocale:<language>` on the command line, and Luckstrap copies that value into `robloxLocale`.
 
-That means it only applies when you press "Play" on the Roblox website. Launching from Luckstrap's favourites or recently played has no `gameLocale` on the command line, so the option does nothing there.
+It applies only to launches from the Roblox website. Launches from Luckstrap's favourites or recently played have no `gameLocale` on the command line.
 
 ## Launcher language
 
@@ -20,18 +20,19 @@ Follows the system by default. Language files live in `Bloxstrap/Resources/Strin
 
 First confirm the game was launched from the website. If the website itself shows the wrong language, change the language setting at the bottom of the Roblox site and launch again.
 
+---
 
 # 游戏语言
 
-Roblox 客户端默认按账号设置和地区猜语言，经常和你想的不一样。这个选项可以把游戏内语言固定成网页上显示的语言。
+Roblox 客户端按账号设置和地区选择语言。该选项把游戏内语言固定为网页上显示的语言。
 
 ## 强制游戏语言
 
 设置 → 行为 → 强制游戏语言。
 
-原理是改启动参数：网页端启动游戏时会在命令行里带上 `gameLocale:<语言>`，Luckstrap 把这个值填到 `robloxLocale` 里，客户端就用这个语言启动。
+该选项修改启动参数：网页端启动游戏时会在命令行里带上 `gameLocale:<语言>`，Luckstrap 把这个值填到 `robloxLocale`。
 
-所以只有从 Roblox 网页点「开始游戏」时才生效。从 Luckstrap 的收藏、最近玩过直接启动，命令行里没有 `gameLocale`，这个选项不起作用。
+只对从 Roblox 网页启动的游戏生效。从 Luckstrap 的收藏或最近玩过启动时，命令行里没有 `gameLocale`。
 
 ## 启动器自己的语言
 

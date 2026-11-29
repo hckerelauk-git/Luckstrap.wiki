@@ -17,13 +17,13 @@ The second switch is greyed out while the first is off.
 
 ## 3. The game was launched by Luckstrap
 
-Starting a game from the browser, or from the Roblox desktop app, will not produce a status. The client has to be started by Luckstrap.
+A game started from the browser or the Roblox desktop app shows no status. Only clients started by Luckstrap do.
 
 ## 4. Activity sharing is allowed in Discord
 
 Discord user settings → Activity privacy → turn on "Share your detected activities with others".
 
-Invisible mode hides your status from others; seeing it yourself is normal.
+Invisible mode hides the status from others; your own client still shows it.
 
 ## 5. Restart once
 
@@ -33,6 +33,7 @@ After a Discord update or reinstall, the existing connection drops. Close the ga
 
 Open the latest log in `%LOCALAPPDATA%\Luckstrap\Logs` and search for `RichPresence` and `Activity`. If there is no connection entry at all, step 2 most likely did not take effect.
 
+---
 
 # Discord 状态不显示
 
@@ -53,13 +54,13 @@ Open the latest log in `%LOCALAPPDATA%\Luckstrap\Logs` and search for `RichPrese
 
 ## 3. 游戏是从 Luckstrap 启动的
 
-直接在浏览器里点开始游戏，或者从 Roblox 桌面端进游戏，状态不会出现。必须是 Luckstrap 启动的客户端。
+从浏览器或 Roblox 桌面端启动的游戏不显示状态。仅 Luckstrap 启动的客户端显示状态。
 
 ## 4. Discord 里允许显示活动
 
 Discord 用户设置 → 活动状态 → 活动隐私，把「显示当前活动」打开。
 
-隐身状态下别人看不到你的状态，自己看自己是正常的。
+隐身状态下其他人看不到状态，自己的客户端仍会显示。
 
 ## 5. 重启一次
 

@@ -14,7 +14,7 @@ With it enabled, Alt+Enter enters Direct3D exclusive fullscreen, which skips a l
 - The client's embedded browser does not open, so the server list and badges are unavailable
 - VSync glitches, wrong resolutions and a missing mouse cursor can occur
 
-If you would rather avoid all that, do not press Alt+Enter, use normal fullscreen.
+Do not press Alt+Enter; use normal fullscreen.
 
 ## Framerate limit
 
@@ -48,6 +48,7 @@ When Windows display scaling is above 100%, Roblox lowers its render resolution 
 
 This option is not exposed in the interface. The flag names stay in the code for reference.
 
+---
 
 # FastFlags 预设
 
@@ -65,15 +66,15 @@ FastFlags 是 Roblox 用来远程调整客户端行为的开关。Luckstrap 把�
 - 客户端内嵌的浏览器打不开，看不了服务器列表和徽章
 - 可能出现 VSync 异常、分辨率不对、鼠标指针消失
 
-不想碰到这些就别按 Alt+Enter，用普通全屏。
+不要按 Alt+Enter，使用普通全屏。
 
 ## 帧率上限
 
 对应 `DFIntTaskSchedulerTargetFps`。
 
-填数字就是帧率上限。填 0 等于不写这个 flag，回到 Roblox 自带的帧率限制。
+填入数值即为帧率上限。填 0 表示不写该 flag，使用 Roblox 自带的帧率限制。
 
-调高之后可能出现网络延迟变大、传送或进游戏时崩溃。有些游戏的逻辑按 60 帧设计，超过之后行为会变。遇到问题先把这里改回 0。
+调高后可能出现网络延迟变大、传送或进游戏时崩溃。部分游戏的逻辑按 60 帧设计。出现问题时先改回 0。
 
 ## 光照技术
 

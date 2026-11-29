@@ -6,7 +6,7 @@ When the client download fails at launch it is usually network related. Check th
 
 Settings → Tools → Network, press start.
 
-It tests each domain used along the launch path: client download, version info, avatars, the Roblox site. Whatever turns red is the broken segment.
+It tests each domain used along the launch path: client download, version info, avatars, the Roblox site. Red marks the failing segment.
 
 ## 2. Read the actual error
 
@@ -35,18 +35,19 @@ Close Luckstrap and delete:
 %LOCALAPPDATA%\Luckstrap\Downloads
 ```
 
-Start it again and it re-downloads.
+The next launch downloads again.
 
 ## 5. Force a reinstall
 
 Settings → Behaviour → Force reinstall Roblox, turn it on and launch once. This skips the existing local version and runs a full install.
 
-Turn the switch back off afterwards, otherwise it reinstalls on every launch.
+Turn the switch back off after the install.
 
 ## None of it works
 
 Open an [issue](https://github.com/hckerelauk-git/Luckstrap/issues) with the log file and a screenshot of the network test result.
 
+---
 
 # 下载 Roblox 失败
 
@@ -56,7 +57,7 @@ Open an [issue](https://github.com/hckerelauk-git/Luckstrap/issues) with the log
 
 设置 → 工具 → 网络，点开始。
 
-它会逐个测启动链路上用到的域名：客户端下载、版本信息、头像、Roblox 主站。哪一项红的就是哪一段不通。
+它会逐个测启动链路上用到的域名：客户端下载、版本信息、头像、Roblox 主站。标红的一项即为不通的环节。
 
 ## 2. 看具体报错
 
@@ -85,14 +86,14 @@ hosts 文件里如果有 `roblox.com` 相关的条目，先注释掉再试。
 %LOCALAPPDATA%\Luckstrap\Downloads
 ```
 
-再启动一次，会重新下。
+再次启动会重新下载。
 
 ## 5. 强制重装
 
-设置 → 行为 → 强制重新安装 Roblox，勾上之后启动一次。这个会跳过本地已有的版本，重新走一遍完整安装。
+设置 → 行为 → 强制重新安装 Roblox，勾上之后启动一次。该选项跳过本地已有的版本，执行完整安装。
 
-装完记得把这个开关关掉，不然每次启动都重装。
+安装完成后关闭该开关。
 
 ## 都不行
 
-到 [Issues](https://github.com/hckerelauk-git/Luckstrap/issues) 提，附上日志文件和网络诊断的结果截图。
+在 [Issues](https://github.com/hckerelauk-git/Luckstrap/issues) 提交，附日志文件和网络诊断截图。

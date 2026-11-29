@@ -6,26 +6,26 @@ Multiple accounts, favourites, region picking, FastFlags, mods, Discord status.
 
 ## Download
 
-Grab a build from [Releases](https://github.com/hckerelauk-git/Luckstrap/releases).
+Download a build from [Releases](https://github.com/hckerelauk-git/Luckstrap/releases).
 
 | File | Needs .NET 10 desktop runtime | Notes |
 |---|---|---|
 | `Luckstrap-full.exe` | No | Single file, about 186 MB |
 | `Luckstrap-lite.exe` | Yes | Single file, about 13 MB |
-| `Luckstrap-v*-win-x64-full-compressed.zip` | No | Unpacks itself on launch, about a second slower |
-| `Luckstrap-v*-win-x64-lite-compressed.zip` | Yes | Unpacks to an exe plus a pile of dlls, do not take the exe alone |
+| `Luckstrap-v*-win-x64-full-compressed.zip` | No | Self-extracting, adds about a second to startup |
+| `Luckstrap-v*-win-x64-lite-compressed.zip` | Yes | Exe plus dlls, keep them in one folder |
 
-If the runtime is missing, Windows shows a prompt with a download link.
+The runtime is a separate download from [Microsoft](https://dotnet.microsoft.com/download/dotnet/10.0).
 
 ## Install
 
-Double-click the exe. The first launch asks where to install, after that use the Start menu or desktop shortcut.
+Double-click the exe. The first launch asks for an install folder. Later launches go through the Start menu or desktop shortcut.
 
 Configuration lives in `%LOCALAPPDATA%\Luckstrap`, separate from Bloxstrap.
 
 ## Migrating from Bloxstrap
 
-Install over it. Settings, favourites and accounts do not carry over, they have to be set up again.
+Install over it. Settings, favourites and accounts do not carry over.
 
 ## Documentation
 
@@ -41,6 +41,7 @@ Install over it. Settings, favourites and accounts do not carry over, they have 
 
 Report problems in [Issues](https://github.com/hckerelauk-git/Luckstrap/issues) and attach the log from `%LOCALAPPDATA%\Luckstrap\Logs`.
 
+---
 
 # Luckstrap（中文）
 
@@ -56,20 +57,20 @@ Roblox 启动器，基于 [Bloxstrap](https://github.com/bloxstraplabs/bloxstrap
 |---|---|---|
 | `Luckstrap-full.exe` | 不需要 | 单文件，约 186 MB |
 | `Luckstrap-lite.exe` | 需要 | 单文件，约 13 MB |
-| `Luckstrap-v*-win-x64-full-compressed.zip` | 不需要 | 压缩过，启动前要先解压自己，慢一秒左右 |
-| `Luckstrap-v*-win-x64-lite-compressed.zip` | 需要 | 解压出来是 exe 加一堆 dll，不能只拿走 exe |
+| `Luckstrap-v*-win-x64-full-compressed.zip` | 不需要 | 自解压，启动多约一秒 |
+| `Luckstrap-v*-win-x64-lite-compressed.zip` | 需要 | exe 和 dll 放在同一目录 |
 
-`lite` 系列没装运行时时，Windows 会弹提示并给出下载地址。
+运行时从 [微软](https://dotnet.microsoft.com/download/dotnet/10.0) 下载。
 
 ## 安装
 
-双击 exe。首次启动会让你选安装目录，之后从开始菜单或桌面快捷方式打开。
+双击 exe。首次启动选择安装目录，之后从开始菜单或桌面快捷方式打开。
 
 配置目录是 `%LOCALAPPDATA%\Luckstrap`，和 Bloxstrap 分开。
 
 ## 从 Bloxstrap 迁移
 
-覆盖安装即可。设置、收藏、账号不会带过来，需要重新配置。
+覆盖安装即可。设置、收藏、账号不会带过来。
 
 ## 文档
 

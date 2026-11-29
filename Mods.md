@@ -26,7 +26,7 @@ These can be toggled directly in Settings → Mods:
 | Old avatar editor | Restores the old Avatar editor background |
 | Emoji type | Picks which font renders emoji |
 
-Presets just write files into the mods folder. Turning one off deletes the file and the client goes back to normal.
+Presets write files into the mods folder. Turning one off deletes the file.
 
 ## Custom font
 
@@ -44,6 +44,7 @@ On launch, Luckstrap rewrites the client font family configuration to point at t
 - Only touch client files, do not modify anything in `Versions`, it gets overwritten on update
 - A failed mod application does not block the game from starting, the log records it
 
+---
 
 # 模组
 
@@ -63,7 +64,7 @@ Modifications\content\sounds\action_footsteps_plastic.mp3
 
 ## 预设
 
-设置 → 模组里可以直接勾的几项：
+设置 → 模组中可勾选的项：
 
 | 预设 | 作用 |
 |---|---|
@@ -73,7 +74,7 @@ Modifications\content\sounds\action_footsteps_plastic.mp3
 | 旧版虚拟形象编辑器 | 换回旧的 Avatar 编辑器背景 |
 | 表情符号类型 | 选 emoji 用哪套字体渲染 |
 
-预设本质上是往模组目录里写文件，勾掉之后文件被删除，客户端恢复原样。
+预设会往模组目录写入文件，取消勾选后文件被删除。
 
 ## 自定义字体
 

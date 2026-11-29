@@ -39,6 +39,7 @@ Windows caches icons. If nothing changes, move the shortcut to another folder an
 
 The whole folder is deleted. Shortcuts that already use one of these icons keep it, they have to be changed back by hand.
 
+---
 
 # 快捷方式图标
 
