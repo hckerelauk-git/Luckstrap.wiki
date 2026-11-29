@@ -15,7 +15,7 @@ Download a build from [Releases](https://github.com/hckerelauk-git/Luckstrap/rel
 | `Luckstrap-v*-win-x64-full-compressed.zip` | No | Self-extracting, adds about a second to startup |
 | `Luckstrap-v*-win-x64-lite-compressed.zip` | Yes | Exe plus dlls, keep them in one folder |
 
-`Luckstrap.exe` without a suffix is for auto-update from older versions.
+`Luckstrap.exe` without a suffix is the compressed self-contained build. Older clients use it for auto-update.
 
 The runtime is a separate download from [Microsoft](https://dotnet.microsoft.com/download/dotnet/10.0).
 
@@ -62,7 +62,7 @@ Roblox 启动器，基于 [Bloxstrap](https://github.com/bloxstraplabs/bloxstrap
 | `Luckstrap-v*-win-x64-full-compressed.zip` | 不需要 | 自解压，启动多约一秒 |
 | `Luckstrap-v*-win-x64-lite-compressed.zip` | 需要 | exe 和 dll 放在同一目录 |
 
-不带后缀的 `Luckstrap.exe` 供旧版本自动更新使用。
+不带后缀的 `Luckstrap.exe` 是压缩且自带运行时的版本，供旧版本自动更新使用。
 
 运行时从 [微软](https://dotnet.microsoft.com/download/dotnet/10.0) 下载。
 
