@@ -10,7 +10,7 @@ That information is used for:
 - Server location (tells you which datacenter the server is in after joining)
 - Server history in Recently played and Favourites
 
-With it off, none of the above works. Luckstrap does not upload this data, it stays local.
+With it off, the in-game status, server location and server history stop working. The launcher status still shows. Luckstrap does not upload this data, it stays local.
 
 ## Server location querying
 

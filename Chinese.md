@@ -55,7 +55,7 @@ Roblox 启动器，基于 [Bloxstrap](https://github.com/bloxstraplabs/bloxstrap
 - 服务器位置（加入游戏后提示服务器在哪个机房）
 - 最近玩过、收藏里的服务器记录
 
-关掉之后上面这些都不工作。Luckstrap 不上传这些信息，只在本地用。
+关掉之后游戏内状态、服务器位置和服务器记录都不工作，启动器状态照常显示。Luckstrap 不上传这些信息，只在本地用。
 
 ### 服务器位置查询
 
@@ -80,8 +80,8 @@ Roblox 启动器，基于 [Bloxstrap](https://github.com/bloxstraplabs/bloxstrap
 前提条件：
 
 - Discord 桌面客户端装着并且开着，网页版不行
-- 设置 → 附属功能 → 启用游戏跟踪 打开
 - 设置 → 附属功能 → 显示游戏活动 打开
+- 游戏内状态还需要「启用游戏跟踪」，启动器状态不需要
 
 不显示的话看 [Discord 状态不显示](Discord-Rich-Presence)。
 
@@ -93,14 +93,11 @@ Roblox 启动器，基于 [Bloxstrap](https://github.com/bloxstraplabs/bloxstrap
 
 网页版 Discord 和手机端收不到本地状态，必须是装在电脑上的桌面客户端，并且当前登录的是同一个账号。
 
-### 2. 两个开关都打开了
+### 2. 显示游戏活动打开了
 
-设置 → 附属功能：
+设置 → 附属功能 → 显示游戏活动。
 
-- 启用游戏跟踪
-- 显示游戏活动
-
-第二个开关在第一个关掉时是灰的。
+游戏内状态还需要「启用游戏跟踪」，启动器状态不需要。
 
 ### 3. 游戏是从 Luckstrap 启动的
 

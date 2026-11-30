@@ -6,14 +6,11 @@ Check these in order.
 
 The web version and the mobile app cannot receive local status. It has to be the desktop client installed on the same PC, logged into the same account.
 
-## 2. Both switches are on
+## 2. Show game activity is on
 
-Settings → Integrations:
+Settings → Integrations → Show game activity.
 
-- Enable activity tracking
-- Show game activity
-
-The second switch is greyed out while the first is off.
+In-game status also needs "Enable activity tracking". The launcher status (launcher icon and avatar) does not.
 
 ## 3. The game was launched by Luckstrap
 
