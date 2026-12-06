@@ -34,6 +34,7 @@ Install over it. Settings, favourites and accounts do not carry over.
 - [FastFlags presets](FastFlags)
 - [Activity tracking and Discord status](Activity-Tracking)
 - [Discord status not showing](Discord-Rich-Presence)
+- [Friends](Friends)
 - [Mods](Mods)
 - [Shortcut icons](Shortcut-Icons)
 - [Game language](Localisation)
