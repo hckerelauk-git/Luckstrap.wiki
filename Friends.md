@@ -2,7 +2,7 @@
 
 The Friends page lists the friends of the account currently signed in.
 
-The friend list is on by default for new installs, and the Friends entry appears in the sidebar. Turn it off or on at Settings → Behaviour → Friends list; the sidebar entry hides and shows with the switch. Upgrades keep the saved choice from the previous version.
+The friend list is on by default for new installs, and the Friends entry appears in the sidebar. Turn it off or on at Settings → Luckstrap → Friends list; the sidebar entry hides and shows with the switch. Upgrades keep the saved choice from the previous version.
 
 | Field | Content |
 |---|---|
