@@ -2,6 +2,8 @@
 
 The Friends page lists the friends of the account currently signed in.
 
+The friend list is on by default for new installs, and the Friends entry appears in the sidebar. Turn it off or on at Settings → Behaviour → Friends list; the sidebar entry hides and shows with the switch. Upgrades keep the saved choice from the previous version.
+
 | Field | Content |
 |---|---|
 | Name | Display name, with the username below |
@@ -11,6 +13,8 @@ The Friends page lists the friends of the account currently signed in.
 The join button starts that game through Luckstrap. FastFlags, mods and the Discord status apply as usual.
 
 The list loads when the page opens, refreshes every minute while it stays open, and refreshes on demand with the Refresh button.
+
+When loading fails, the page shows the reason and a Retry button. Repeated failures back off the automatic refresh to 120 seconds and then 300 seconds; a Retry, or one successful refresh, returns it to 60 seconds.
 
 ## Requirements
 
