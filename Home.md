@@ -31,16 +31,20 @@ Install over it. Settings, favourites and accounts do not carry over.
 
 ## Documentation
 
+- [Updating](Updating)
+- [Crash reports](Crash-reports)
+- [Switching between Roblox and Luckstrap](Switching-between-Roblox-and-Bloxstrap)
 - [FastFlags presets](FastFlags)
 - [Activity tracking and Discord status](Activity-Tracking)
 - [Discord status not showing](Discord-Rich-Presence)
 - [Friends](Friends)
 - [Mods](Mods)
 - [Shortcut icons](Shortcut-Icons)
-- [Game language](Localisation)
+- [Game language and launcher language](Localisation)
 - [Roblox download failures](Unable-to-download-Roblox)
+- [Roblox crashes or does not launch](Roblox-crashes-or-does-not-launch)
 - [中文文档](Chinese)
 
 ## Feedback
 
-Report problems in [Issues](https://github.com/hckerelauk-git/Luckstrap/issues) and attach the log from `%LOCALAPPDATA%\Luckstrap\Logs`.
+Report problems in [Issues](https://github.com/hckerelauk-git/Luckstrap/issues) and attach the log from `%LOCALAPPDATA%\Luckstrap\Logs`. If Luckstrap showed an exception dialog, the crash report in `%LOCALAPPDATA%\Luckstrap\Logs\Crashes` is the most useful file to attach; cookies and tokens are already removed from it.
