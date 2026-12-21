@@ -6,13 +6,15 @@ The friend list is on by default for new installs, and the Friends entry appears
 
 | Field | Content |
 |---|---|
-| Name | Display name, with the username below |
+| Name | Display name (the username is used only when the display name is empty) |
 | Status | Offline, online, in a game, or in Studio |
 | Join | Shown when the friend is in a game |
 
 The join button starts that game through Luckstrap. FastFlags, mods and the Discord status apply as usual.
 
-The list loads when the page opens, refreshes every minute while it stays open, and refreshes on demand with the Refresh button.
+Friends are grouped into In game, Online and Offline, and can be sorted by status or by name. The list loads when the page opens, refreshes every minute while it stays open, and refreshes on demand with the Refresh button.
+
+If the presence request fails, the page falls back to the online-friends endpoint, so in-game details still show when Roblox returns them.
 
 When loading fails, the page shows the reason and a Retry button. Repeated failures back off the automatic refresh to 120 seconds and then 300 seconds; a Retry, or one successful refresh, returns it to 60 seconds.
 
