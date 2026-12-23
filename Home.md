@@ -4,6 +4,8 @@ A Roblox launcher based on [Bloxstrap](https://github.com/bloxstraplabs/bloxstra
 
 Multiple accounts, favourites, region picking, FastFlags, mods, Discord status.
 
+Website: [luckstrap.elauk.top](https://luckstrap.elauk.top/) ([English](https://luckstrap.elauk.top/en/))
+
 ## Download
 
 Download a build from [Releases](https://github.com/hckerelauk-git/Luckstrap/releases).
