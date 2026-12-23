@@ -33,7 +33,10 @@ Install over it. Settings, favourites and accounts do not carry over.
 
 - [Updating](Updating)
 - [Settings search](Settings-search)
+- [Accounts](Accounts)
+- [Favorites and quick launch](Favorites-and-Quick-Launch)
 - [Crash reports](Crash-reports)
+- [Troubleshooting](Troubleshooting)
 - [Switching between Roblox and Luckstrap](Switching-between-Roblox-and-Bloxstrap)
 - [FastFlags presets](FastFlags)
 - [Activity tracking and Discord status](Activity-Tracking)
